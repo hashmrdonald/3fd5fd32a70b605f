@@ -1,0 +1,67 @@
+[Script Info]
+Title: English (US)
+Original Script: kadokawapictures  [http://www.crunchyroll.com/user/kadokawapictures]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: italicstop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: flashback italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: flashbacktop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,8,0020,0020,0018,0
+Style: flashbackitalicstop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: overlap,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: overlaptop,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: overlap italics,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: sign_Arial,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_ArialBlack,Arial Black,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_CourierNew,Courier New,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_ComicSansMS,Comic Sans MS,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_Georgia,Georgia,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_Impact,Impact,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_TimesNewRoman,Times New Roman,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_TrebuchetMS,Trebuchet MS,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_Verdana,Verdana,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:01:54.93,0:01:59.01,sign_ArialBlack,,0000,0000,0000,,{\clip(275,106,384,112)\pos(328,128.4)\fs23\3c&HB8CAFE&\bord1.5\fad(481,482)\i1\c&H2015E6&}Episode 11
+Dialogue: 0,0:01:54.93,0:01:59.01,sign_ArialBlack,,0000,0000,0000,,{\clip(275,112,384,118)\pos(328,128.4)\fs23\3c&HB8CAFE&\bord1.5\fad(481,482)\i1\c&H2E30EA&}Episode 11
+Dialogue: 0,0:01:54.93,0:01:59.01,sign_ArialBlack,,0000,0000,0000,,{\clip(275,118,384,124)\pos(328,128.4)\fs23\3c&HB8CAFE&\bord1.5\fad(481,482)\i1\c&H3B4AEE&}Episode 11
+Dialogue: 0,0:01:54.93,0:01:59.01,sign_ArialBlack,,0000,0000,0000,,{\clip(275,124,384,130)\pos(328,128.4)\fs23\3c&HB8CAFE&\bord1.5\fad(481,482)\i1\c&H4865F1&}Episode 11
+Dialogue: 0,0:01:54.93,0:01:59.01,sign_ArialBlack,,0000,0000,0000,,{\clip(275,130,384,136)\pos(328,128.4)\fs23\3c&HB8CAFE&\bord1.5\fad(481,482)\i1\c&H5680F5&}Episode 11
+Dialogue: 0,0:01:54.93,0:01:59.01,sign_ArialBlack,,0000,0000,0000,,{\clip(152,231,484,237)\pos(315,230)\an8\fs24\3c&HB8CAFE&\bord1.5\fad(481,482)\i1\fsp.1\c&H2015E6&}The Red Ranger and a New Power
+Dialogue: 0,0:01:54.93,0:01:59.01,sign_ArialBlack,,0000,0000,0000,,{\clip(152,237,484,243)\pos(315,230)\an8\fs24\3c&HB8CAFE&\bord1.5\fad(481,482)\i1\fsp.1\c&H2E30EA&}The Red Ranger and a New Power
+Dialogue: 0,0:01:54.93,0:01:59.01,sign_ArialBlack,,0000,0000,0000,,{\clip(152,243,484,249)\pos(315,230)\an8\fs24\3c&HB8CAFE&\bord1.5\fad(481,482)\i1\fsp.1\c&H3B4AEE&}The Red Ranger and a New Power
+Dialogue: 0,0:01:54.93,0:01:59.01,sign_ArialBlack,,0000,0000,0000,,{\clip(152,249,484,255)\pos(315,230)\an8\fs24\3c&HB8CAFE&\bord1.5\fad(481,482)\i1\fsp.1\c&H4865F1&}The Red Ranger and a New Power
+Dialogue: 0,0:01:54.93,0:01:59.01,sign_ArialBlack,,0000,0000,0000,,{\clip(152,255,484,261)\pos(315,230)\an8\fs24\3c&HB8CAFE&\bord1.5\fad(481,482)\i1\fsp.1\c&H5680F5&}The Red Ranger and a New Power
+Dialogue: 0,0:03:44.95,0:03:47.21,sign_Verdana,Sign,0000,0000,0000,,{\i1\shad0\3c&HFFFFFF&\c&H275BFF&\fad(270,1)\pos(328,250)\fsp6}G{\c&H329EFF&}r{*\c&H28CEFF&}e{\c&H4AF1FF&}a{*\c&H22FFDA&}t {\c&H2BFF8F&}B{*\c&H5AF77C&}o{*\c&H8AF069&}n{\c&HB9E856&}d {\c&HFFA941&}S{\c&HFF3E61&}w{\c&HFF108C&}o{*\c&HC00BA5&}r{\c&H8206BE&}d
+Dialogue: 0,0:09:31.76,0:09:34.09,sign_Verdana,Sign,0000,0000,0000,,{\i1\shad0\3c&HFFFFFF&\c&H275BFF&\fad(270,1)\pos(335,240)\fscx95}H{*\c&H2E7CF8&}o{\c&H369DF0&}p{*\c&H32CEF2&}e{\c&H2DFFF4&}f{*\c&H2FFFD8&}u{*\c&H30FFBC&}l {\c&H34FF83&}K{*\c&H56F278&}i{*\c&H78E66E&}z{*\c&H9AD964&}u{\c&HBCCC59&}n{*\c&HCFC44E&}a {\c&HF5B339&}S{*\c&HEE8552&}c{*\c&HE8576C&}e{\c&HE12985&}p{*\c&HCA2596&}t{*\c&HB321A8&}e{\c&H9C1DB9&}r
+Dialogue: 0,0:10:02.29,0:10:04.71,sign_Verdana,Sign,0000,0000,0000,,{\i1\shad0\3c&HFFFFFF&\c&H386196&\fad(270,1)\pos(340,220)\fsp1}G{*\c&H4B82AE&}o{\c&H5EA2C7&}l{*\c&H6CB6DC&}d{\c&H7BCAF2&}e{*\c&H8CCFF3&}n {\c&HAED9F4&}K{*\c&H90BBD4&}i{*\c&H719CB5&}z{\c&H537E95&}u{*\c&H628EA6&}n{*\c&H709EB8&}a {\c&H8DBFDA&}K{*\c&H8EC8E2&}a{\c&H8ED0EB&}i{*\c&H79B4D2&}s{*\c&H6499BA&}e{\c&H4F7DA1&}r
+Dialogue: 0,0:11:13.61,0:11:19.07,sign_Verdana,Sign,0000,0000,0000,,{\i1\shad0\3c&HFFFFFF&\c&H275BFF&\fad(270,434)\pos(325,220)\fscx85}E{*\c&H3479FA&}l{*\c&H4298F4&}e{\c&H4FB6EF&}m{*\c&H54D7F5&}e{\c&H59F8FB&}n{*\c&H51F9E4&}t{*\c&H48FBCC&}a{*\c&H40FCB5&}l {\c&H2FFF86&}K{*\c&H50F879&}i{*\c&H71F16D&}z{\c&H92EA60&}u{*\c&HA3DE60&}n{*\c&HB4D261&}a {\c&HD6BA62&}R{*\c&HDF9270&}e{\c&HE86A7D&}b{*\c&HDA6089&}u{*\c&HCD5696&}i{*\c&HC04BA2&}l{\c&HB241AE&}d
+Dialogue: 0,0:14:32.10,0:14:37.06,sign_Arial,Eyecatch sign,0000,0000,0000,,{\fs8\an7\3c&H340D28&\shad0\bord4\fad(1025,1)\pos(54.667,159)}A new weapon born from the bond between Red\N and Yihdra.
+Dialogue: 0,0:14:32.35,0:14:37.06,sign_Arial,Eyecatch sign,0000,0000,0000,,{\fs8\an1\3c&H340D28&\shad0\bord4\fad(1025,1)\pos(260.667,198)}Able to convert Bond Energy into mana,\N which can then be used freely.
+Dialogue: 0,0:14:34.19,0:14:37.06,sign_Verdana,Eyecatch sign,0000,0000,0000,,{\i1\shad0\3c&HFFFFFF&\c&H275BFF&\fad(270,1)\fscx65\an8\pos(385,295)}H{*\c&H2E7CF8&}o{\c&H369DF0&}p{*\c&H32CEF2&}e{\c&H2DFFF4&}f{*\c&H2FFFD8&}u{*\c&H30FFBC&}l {\c&H34FF83&}K{*\c&H56F278&}i{*\c&H78E66E&}z{*\c&H9AD964&}u{\c&HBCCC59&}n{*\c&HCFC44E&}a {\c&HF5B339&}S{*\c&HEE8552&}c{*\c&HE8576C&}e{\c&HE12985&}p{*\c&HCA2596&}t{*\c&HB321A8&}e{\c&H9C1DB9&}r
+Dialogue: 0,0:14:38.98,0:14:42.07,sign_Verdana,Eyecatch sign,0000,0000,0000,,{\shad0\3c&H003938&\fs13\fad(1151,1)\blur2\c&H1AEDE6&\an4\pos(501.134,194)}Birthdate:
+Dialogue: 0,0:14:39.40,0:14:42.07,sign_Verdana,Eyecatch sign,0000,0000,0000,,{\shad0\3c&H003938&\fs13\fad(1151,1)\blur2\c&H1AEDE6&\an4\pos(511.134,231)}Hobbies\NTalents:
+Dialogue: 0,0:14:39.73,0:14:42.07,sign_Verdana,Eyecatch sign,0000,0000,0000,,{\shad0\3c&H003938&\fs13\fad(1151,1)\blur2\c&H1AEDE6&\an4\pos(491.134,270)}Wish:
+Dialogue: 0,0:14:39.73,0:14:42.07,sign_Verdana,Eyecatch sign,0000,0000,0000,,{\shad0\3c&H413936&\fs9\fad(1151,1)\blur2\c&HFFFFF7&\an8\pos(475,300)}To marry the Demon Queen
+Dialogue: 0,0:14:39.98,0:14:42.07,sign_Verdana,Eyecatch sign,0000,0000,0000,,{\shad0\3c&H2C1411&\fs15\fad(305,1)\blur2\pos(485,155)\fsp6}Vidan
+Dialogue: 0,0:15:19.27,0:15:21.78,sign_TimesNewRoman,Sign,0000,0000,0000,,{\an8\c&HCB0046&\3c&HFFFFFF&\shad0\bord1.5\fad(400,1)}Royal Demons\N{\fs25\c&HDA00E9&}The Ultimate Lover, {\c&HFB3B2E&}Vidan
+
+ 
